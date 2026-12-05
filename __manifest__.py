@@ -1,6 +1,6 @@
 {
     'name': 'Legal Practice Management',
-    'version': '1.0',
+    'version': '1.0.1',
     'summary': 'Transform Odoo Projects, CRM and Contacts into Legal Practice Management for law firms, with suitable legal fields in CRM client profiles.',
     'description': 'Customizes the Odoo Project app for legal case and matter management, and adds suitable legal fields in the client\'s CRM profile.',
     'author': 'Mohamed Essam',

@@ -691,8 +691,8 @@ class ProjectProject(models.Model):
                     vals['pipeline_type'],
                     company_id=vals.get('company_id'),
                 )
-                if stage:
-                    vals['stage_id'] = stage.id
+                # No stage of its own pipeline yet: none, rather than the default one of another pipeline.
+                vals['stage_id'] = stage.id or False
             
             # Handle tag assignment based on context
             tag = self._get_context_tag()
